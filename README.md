@@ -56,6 +56,7 @@ Try detectors in the browser.
 
 Plug into pull-request flows.
 
+- [PromptSentinel](https://github.com/uniqueopensource/PromptSentinel) - GitHub Action that flags prompt-injection indicators in issue, pull request, and comment text before it reaches an agent.
 - [rag-guardrails-action](https://github.com/MukundaKatta/rag-guardrails-action) - Composite Action wrapping prompt-injection-shield + vector-poison-score. Fail on high severity, warn on medium.
 
 ## Research papers and preprints
