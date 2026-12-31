@@ -75,6 +75,7 @@ Not strictly prompt-injection but commonly composed with it.
 - [agentcast](https://github.com/MukundaKatta/agentcast) - Validate-and-retry loop for structured outputs.
 - [agentsnap](https://github.com/MukundaKatta/agentsnap) - Snapshot tests for tool-call traces.
 - [agentfit](https://github.com/MukundaKatta/agentfit) - Token-aware message truncation.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.
 
 ## Background reading
 
